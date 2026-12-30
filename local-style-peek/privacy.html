@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Local Style Peek v1.1.5 — Privacy Policy</title>
+  <style>
+    :root { --bg: #f6f8fa; --card: #ffffff; --ink: #1f2328; --muted: #59636e; --line: #d0d7de; --accent: #0969da; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 820px; margin: 32px auto; padding: 0 20px 40px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
+    h1 { font-size: 1.6rem; margin: 0 0 12px; }
+    h2 { font-size: 1.25rem; margin: 28px 0 10px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .meta { list-style: none; padding: 12px 16px; margin: 0 0 16px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; font-size: 0.92rem; }
+    .meta li { margin: 4px 0; }
+    code { background: #eff1f3; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav { margin-bottom: 14px; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="nav"><a href="../index.html">&larr; All Policies</a> · <a href="./refund.html">Refund &amp; Support Terms</a></nav>
+    <article class="card">
+      <h1>Local Style Peek v1.1.5 — Privacy Policy / 隐私政策</h1>
+      <ul class="meta">
+        <li><strong>Applicable Version / 适用版本:</strong> Local Style Peek v1.1.5</li>
+        <li><strong>Effective Date / 生效日期:</strong> 2026-12-30</li>
+        <li><strong>Seller / 发布者:</strong> ayingdawang</li>
+        <li><strong>Support Email / 支持邮箱:</strong> <a href="mailto:ayingdawang@outlook.com">ayingdawang@outlook.com</a></li>
+        <li><strong>Public Policy URL / 公开地址:</strong> <a href="https://liziqi6503.github.io/extension-policies/local-style-peek/privacy.html">https://liziqi6503.github.io/extension-policies/local-style-peek/privacy.html</a></li>
+        <li><strong>External Checkout / 外部结账页:</strong> <a href="https://xiyingdawang.gumroad.com/l/local-style-peek">https://xiyingdawang.gumroad.com/l/local-style-peek</a></li>
+      </ul>
+
+      <h2>Summary (English)</h2>
+      <ol>
+        <li><strong>100% Offline Webpage Inspection:</strong> All DOM/CSS inspection, box-model overlay, WCAG contrast calculation, palette counting, and <code>:root</code> variable extraction execute locally in browser memory. Zero webpage content, URLs, form inputs, passwords, cookies, or browsing history are collected or transmitted.</li>
+        <li><strong>Popup-Only License Verification:</strong> HTTPS <code>POST</code> requests to <code>https://api.gumroad.com/v2/licenses/verify</code> (sending only <code>product_id</code> <code>pPQ4yH-Xd4XSDrpSyrbaww==</code>, <code>license_key</code>, and <code>increment_uses_count</code>) occur solely when you click <strong>Activate</strong>, click <strong>Re-verify</strong>, or open the toolbar popup <strong>30 days</strong> after the last successful verification (24-hour retry cooldown on network errors while preserving local offline access). Language detection and switching (<code>en</code>, <code>zh-CN</code>, <code>ja</code>, <code>ko</code>, <code>fr</code>, <code>de</code>) run 100% offline.</li>
+        <li><strong>Zero Buyer PII Stored:</strong> Buyer personal fields returned by Gumroad (email, name, card summary, IP country, order ID) are discarded immediately in memory and never logged or stored.</li>
+        <li><strong>Trusted Storage Isolation (<code>TRUSTED_CONTEXTS</code>):</strong> Minimal activation metadata (<code>lsp_commercial_activation_v1</code>) and explicit user language preference (<code>lsp_ui_lang_v1</code> in <code>["en", "zh-CN", "ja", "ko", "fr", "de"]</code>, stored independently of the license record and verified on read-back) are saved solely in <code>chrome.storage.local</code> locked to <code>TRUSTED_CONTEXTS</code> (inaccessible to content scripts). Click <strong>Deactivate</strong> anytime to wipe local activation data, or uninstall the extension to remove all extension storage.</li>
+        <li><strong>External Checkout &amp; Support:</strong> Payments and refunds are handled externally on Gumroad (<a href="https://xiyingdawang.gumroad.com/l/local-style-peek">https://xiyingdawang.gumroad.com/l/local-style-peek</a>) or via <a href="mailto:ayingdawang@outlook.com">ayingdawang@outlook.com</a>.</li>
+      </ol>
+
+      <h2>隐私政策摘要（简体中文）</h2>
+      <ol>
+        <li><strong>100% 本机离线网页分析：</strong>所有 CSS 读取、盒模型绘制、对比度计算、色板汇总与根变量提取均在本机内存中完成，绝不采集或上传网页内容、URL、输入值、密码、Cookie 或浏览历史。</li>
+        <li><strong>仅弹窗许可证校验：</strong>仅在点击激活、手动复核或距上次成功校验满 <strong>30 天</strong>打开弹窗时（网络异常进入 <strong>24 小时</strong>冷却并保持离线可用），向 <code>https://api.gumroad.com/v2/licenses/verify</code> 发送 <code>product_id</code>（<code>pPQ4yH-Xd4XSDrpSyrbaww==</code>）、<code>license_key</code> 与 <code>increment_uses_count</code>。6 种界面语言识别与切换全程离线。</li>
+        <li><strong>买家个人信息零留存：</strong>Gumroad 响应中的邮箱、姓名、卡摘要、IP 国家与订单号在内存中立即丢弃，绝不存储。</li>
+        <li><strong>可信存储隔离（<code>TRUSTED_CONTEXTS</code>）：</strong>最小激活记录（<code>lsp_commercial_activation_v1</code>）与用户显式选择的语言偏好（<code>lsp_ui_lang_v1</code>，独立于许可证且经读回校验确认）仅保存在 <code>TRUSTED_CONTEXTS</code> 级别的 <code>chrome.storage.local</code> 中，网页内容脚本无法接触。可随时点击「停用本机」清除激活记录，或卸载扩展移除全部本地数据。</li>
+        <li><strong>外部结账与支持：</strong>付款与退款通过 Gumroad（<a href="https://xiyingdawang.gumroad.com/l/local-style-peek">https://xiyingdawang.gumroad.com/l/local-style-peek</a>）或 <a href="mailto:ayingdawang@outlook.com">ayingdawang@outlook.com</a> 处理。</li>
+      </ol>
+    </article>
+  </main>
+</body>
+</html>
